@@ -1,0 +1,82 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Puttagam Privacy Policy</title><style>
+:root{--bg:#fff;--fg:#14213d;--mut:#4a5568;--line:#d9e2f2;--ac:#0B3D91}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1220;--fg:#e8eefc;--mut:#a9b7d0;--line:#24324f;--ac:#8db4ff}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,Helvetica,Arial,sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 16px 64px}h1{color:var(--ac)}h2{margin-top:2em;border-bottom:1px solid var(--line);padding-bottom:.25em}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}a{color:var(--ac)}</style></head><body><main><h1>Puttagam Privacy Policy</h1>
+<p><strong>Effective date:</strong> 1 December 2026
+<strong>Developer:</strong> Nika Red
+<strong>Contact:</strong> support@nikared.com</p>
+<p>Puttagam (&quot;the app&quot;) locks other apps on your Android device and keeps your private files in an encrypted vault. This policy explains what the app does with your information.</p>
+<h2>The short version</h2>
+<ul>
+<li>Puttagam has no accounts, no servers and no analytics. <strong>Your data never leaves your device.</strong></li>
+<li>We do not collect, sell, share or transmit your personal information.</li>
+<li>The app does not use the internet.</li>
+</ul>
+<h2>What stays on your device</h2>
+<p>Everything below is created and stored only on your device, and is never sent to us or anyone else.</p>
+<ul>
+<li><strong>Your PIN.</strong> It is never stored. The app keeps only a cryptographic value derived from it, tied to a key held in the Android Keystore.</li>
+<li><strong>Your vault.</strong> Files and photos you add are encrypted with AES-256 before they are saved. Their names and folder structure are encrypted too. A recovery key is shown once at setup; only you hold it. We cannot recover your PIN or files if you lose both your PIN and recovery key.</li>
+<li><strong>Biometric unlock (optional).</strong> Fingerprint or face data stays inside Android&#39;s biometric system. The app never sees it. It only receives a yes/no result that releases an encryption key protected by the device&#39;s hardware-backed Keystore.</li>
+<li><strong>Your settings.</strong> The list of apps you chose to lock, schedules, and preferences.</li>
+<li><strong>Intruder photos (optional, off by default).</strong> If you turn this on and grant camera access, the app takes a front-camera photo after repeated wrong PIN attempts. Photos are encrypted on your device, shown only after you unlock the app, and you can delete them at any time.</li>
+</ul>
+<h2>Permissions and why we need them</h2>
+<table>
+<thead>
+<tr>
+<th>Permission</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Usage access</td>
+<td>To detect which app is open so the lock screen can appear over apps you chose to lock. The information is used on the spot and is not stored or sent.</td>
+</tr>
+<tr>
+<td>Display over other apps</td>
+<td>To show the lock screen on top of a locked app.</td>
+</tr>
+<tr>
+<td>Foreground service and notification</td>
+<td>To keep protection running. Android requires a visible notification.</td>
+</tr>
+<tr>
+<td>Run at startup</td>
+<td>To restart protection after your phone reboots.</td>
+</tr>
+<tr>
+<td>Camera (optional)</td>
+<td>Only for the intruder photo feature.</td>
+</tr>
+<tr>
+<td>Biometric</td>
+<td>Only if you choose biometric unlock.</td>
+</tr>
+<tr>
+<td>Device administrator (optional)</td>
+<td>Only if you turn on uninstall protection. It stops the app being removed without your PIN. It gives the app no access to your data.</td>
+</tr>
+<tr>
+<td>Ignore battery optimisation</td>
+<td>So Android does not stop protection in the background.</td>
+</tr>
+</tbody></table>
+<p>You can withdraw any permission in Android Settings. Some features will stop working.</p>
+<h2>Calculator disguise</h2>
+<p>If you enable it, the app&#39;s icon and name change to &quot;Calculator&quot; on your device. Nothing else about how it handles your data changes.</p>
+<h2>Backups</h2>
+<p>The app opts out of Android cloud backup and device-to-device transfer. Your vault and settings are not included in backups. If you move to a new phone, they do not transfer.</p>
+<h2>Children</h2>
+<p>Puttagam is not directed at children under 13, and we do not knowingly collect information from anyone.</p>
+<h2>Data deletion</h2>
+<p>Because we hold none of your data, there is nothing for us to delete. To remove everything the app stores, clear its data in Android Settings or uninstall it. If uninstall protection is on, turn it off in the app first.</p>
+<h2>Security</h2>
+<p>Vault files use AES-256-GCM. Your PIN protects the vault key with a memory-hard key-derivation function. Keys that unlock the app by biometric are held in the Android Keystore. No system is perfectly secure, and we cannot guarantee protection against a device that is compromised or rooted.</p>
+<h2>Changes</h2>
+<p>If this policy changes, we will update the date above and note changes in the app&#39;s release notes.</p>
+<h2>Contact</h2>
+<p>support@nikared.com</p>
+</main></body></html>
